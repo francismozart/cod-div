@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Readly Shop: e-books en español por tema</title>
+        <meta
+            name="description"
+            content="Busca un e-book por título o por tema. Material digital en español, con pago único y acceso por correo."
+        />
+        <meta name="theme-color" content="#C92D1C" />
+        <link rel="canonical" href="https://www.readlyshop.com/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.readlyshop.com/" />
+        <meta property="og:locale" content="es_LA" />
+        <meta property="og:site_name" content="Readly Shop" />
+        <meta property="og:title" content="¿Sobre qué quieres leer hoy?" />
+        <meta property="og:description" content="Busca un e-book en español por título o por tema." />
+        <meta property="og:image" content="https://www.readlyshop.com/img/og.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="preload" as="font" type="font/woff2" href="/fonts/familjen-700.woff2" crossorigin />
+        <link
+            rel="icon"
+            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23C92D1C'/%3E%3Cpath d='M11 25V8h6a5 5 0 0 1 0 10h-6m6 0 5 7' fill='none' stroke='%23fff' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E"
+        />
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "WebSite",
+                "name": "Readly Shop",
+                "url": "https://www.readlyshop.com/",
+                "inLanguage": "es"
+            }
+        </script>
+        <style>
+            @font-face {
+                font-family: "Familjen Grotesk";
+                font-weight: 400;
+                font-display: swap;
+                src: url("/fonts/familjen-400.woff2") format("woff2");
+            }
+            @font-face {
+                font-family: "Familjen Grotesk";
+                font-weight: 700;
+                font-display: swap;
+                src: url("/fonts/familjen-700.woff2") format("woff2");
+            }
+            :root {
+                --ink: #17130f;
+                --soft: #574f48;
+                --line: #ddd5cd;
+                --red: #c92d1c;
+                --focus: #ffd35c;
+            }
+            * {
+                box-sizing: border-box;
+                min-width: 0;
+                margin: 0;
+                padding: 0;
+            }
+            body {
+                font: 17px/1.5 "Familjen Grotesk", system-ui, sans-serif;
+                color: var(--ink);
+                background: #fff;
+                overflow-x: clip;
+            }
+            ::selection {
+                background: #ffd9d2;
+                color: var(--ink);
+            }
+            ul {
+                list-style: none;
+            }
+            img {
+                display: block;
+                max-width: 100%;
+                height: auto;
+            }
+            a {
+                color: inherit;
+            }
+            button,
+            input {
+                font: inherit;
+                color: inherit;
+            }
+            [hidden] {
+                display: none !important;
+            }
+            .in {
+                width: min(1160px, 100% - 40px);
+                margin-inline: auto;
+            }
+            .vh {
+                position: absolute;
+                width: 1px;
+                height: 1px;
+                overflow: hidden;
+                clip-path: inset(50%);
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.08;
+                letter-spacing: -0.02em;
+                text-wrap: balance;
+            }
+
+            header {
+                background: var(--red);
+                color: #fff;
+                overflow: hidden;
+            }
+            .logo {
+                display: inline-flex;
+                align-items: center;
+                min-height: 76px;
+                font-weight: 700;
+                font-size: 21px;
+                letter-spacing: -0.02em;
+                text-decoration: none;
+            }
+            .logo:focus-visible {
+                outline: 3px solid var(--focus);
+                outline-offset: -12px;
+            }
+            h1 {
+                max-width: 15ch;
+                margin: clamp(20px, 4vw, 48px) 0 24px;
+                font-size: clamp(36px, 6vw, 60px);
+            }
+            .busca {
+                display: flex;
+                max-width: 740px;
+                padding: 7px;
+                border-radius: 14px;
+                background: #fff;
+                color: var(--ink);
+                box-shadow: 0 18px 40px -18px #4d0e06;
+            }
+            .busca:focus-within {
+                outline: 3px solid var(--focus);
+                outline-offset: 3px;
+            }
+            .busca input {
+                flex: 1;
+                min-height: 54px;
+                padding: 0 16px;
+                border: 0;
+                outline: 0;
+                background: none;
+                font-size: 20px;
+                caret-color: var(--red);
+            }
+            .busca input::placeholder {
+                color: #6f6760;
+            }
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                min-height: 54px;
+                padding: 0 24px;
+                border: 0;
+                border-radius: 9px;
+                background: var(--ink);
+                color: #fff;
+                font-weight: 700;
+                cursor: pointer;
+            }
+            .btn:hover,
+            a:hover > .btn {
+                background: #40352c;
+            }
+            .fila {
+                display: flex;
+                align-items: flex-start;
+                gap: clamp(8px, 2vw, 26px);
+                height: clamp(150px, 17vw, 200px);
+                margin-top: 40px;
+            }
+            .fila:empty {
+                height: clamp(28px, 6vw, 80px);
+                margin: 0;
+            }
+            .fila img {
+                width: calc(100% / 6);
+                filter: drop-shadow(0 12px 14px #5c0f0588);
+            }
+            .fila img:nth-child(even) {
+                margin-top: 26px;
+            }
+
+            main {
+                padding: 34px 0 80px;
+            }
+            .barra {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px 20px;
+                min-height: 44px;
+            }
+            .barra h2 {
+                font-size: 26px;
+            }
+            .temas {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 6px;
+            }
+            .temas button {
+                min-height: 44px;
+                padding: 0 18px;
+                border: 1px solid #cfc7bf;
+                border-radius: 99px;
+                background: #fff;
+                cursor: pointer;
+            }
+            .temas button[aria-pressed="true"] {
+                border-color: var(--ink);
+                background: var(--ink);
+                color: #fff;
+            }
+            main :focus-visible,
+            footer :focus-visible {
+                outline: 3px solid var(--ink);
+                outline-offset: 4px;
+                border-radius: 4px;
+            }
+
+            .grade {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 44px 28px;
+                padding-top: 30px;
+            }
+            .item {
+                display: block;
+                text-decoration: none;
+            }
+            .item img {
+                transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            }
+            .item:hover img {
+                transform: translateY(-6px);
+            }
+            .item h3 {
+                margin: 14px 0 6px;
+                font-size: 21px;
+            }
+            .item p {
+                color: var(--soft);
+                line-height: 1.4;
+            }
+            .item .preco {
+                display: block;
+                margin-top: 8px;
+                font-weight: 700;
+                font-size: 19px;
+            }
+            .item .btn {
+                display: none;
+            }
+
+            /* Con un solo título, la portada sube hacia el buscador. */
+            .solo .item {
+                display: grid;
+                grid-template-columns: 1fr 360px;
+                grid-template-rows: auto auto auto 1fr;
+                column-gap: 60px;
+                justify-items: start;
+                align-items: start;
+            }
+            .solo {
+                display: block;
+                padding-top: 6px;
+            }
+            .solo .item img {
+                grid-column: 2;
+                grid-row: 1 / span 4;
+                margin-top: -330px;
+                filter: drop-shadow(-12px 14px 18px #5c0f0555);
+            }
+            .solo .item h3 {
+                font-size: clamp(34px, 5vw, 54px);
+            }
+            .solo .item p {
+                max-width: 46ch;
+                font-size: 20px;
+            }
+            .solo .item .preco {
+                margin-top: 14px;
+                font-size: 24px;
+            }
+            .solo .item .btn {
+                display: inline-flex;
+                margin-top: 22px;
+            }
+
+            .vazio {
+                padding: 30px 0;
+            }
+            .vazio h3 {
+                margin-bottom: 8px;
+                font-size: 26px;
+                overflow-wrap: anywhere;
+            }
+            .vazio .btn {
+                margin-top: 18px;
+            }
+            footer {
+                padding: 30px 0 40px;
+                border-top: 1px solid var(--line);
+                font-size: 16px;
+            }
+
+            @media (max-width: 900px) {
+                .grade {
+                    grid-template-columns: repeat(3, 1fr);
+                }
+            }
+            @media (max-width: 1160px) {
+                .solo .item {
+                    grid-template-columns: 1fr 240px;
+                    column-gap: 36px;
+                }
+                .solo .item img {
+                    margin-top: -40px;
+                }
+            }
+            @media (max-width: 600px) {
+                .busca input {
+                    min-height: 50px;
+                    padding: 0 10px;
+                    font-size: 17px;
+                }
+                .busca .btn {
+                    min-height: 50px;
+                    padding: 0 14px;
+                }
+                .fila img {
+                    width: calc((100% - 16px) / 3);
+                }
+                .fila img:nth-child(n + 4) {
+                    display: none;
+                }
+                .grade {
+                    grid-template-columns: 1fr 1fr;
+                    gap: 34px 18px;
+                }
+                .solo .item {
+                    grid-template-columns: 128px 1fr;
+                    grid-template-rows: auto auto 1fr auto;
+                    column-gap: 18px;
+                }
+                .solo .item img {
+                    grid-column: 1;
+                    grid-row: 1 / span 3;
+                    margin-top: 14px;
+                }
+                .solo .item h3 {
+                    font-size: 28px;
+                }
+                .solo .item p {
+                    font-size: 17px;
+                }
+                .solo .item .preco {
+                    margin-top: 8px;
+                    font-size: 20px;
+                }
+                .solo .item .btn {
+                    grid-column: 1 / -1;
+                    width: 100%;
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                .item img {
+                    transition: none;
+                }
+            }
+        </style>
+
+        <!-- Meta Pixel Code -->
+        <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3046214605584924');
+        fbq('track', 'PageView');
+        </script>
+        <!-- End Meta Pixel Code -->
+    </head>
+    <body>
+        <header>
+            <div class="in">
+                <a class="logo" href="/">Readly Shop</a>
+                <h1>¿Sobre qué quieres leer hoy?</h1>
+                <form class="busca" role="search" id="busca">
+                    <label class="vh" for="q">Buscar por título o tema</label>
+                    <input
+                        id="q"
+                        type="search"
+                        placeholder="Busca un título o tema"
+                        autocomplete="off"
+                        enterkeyhint="search"
+                    />
+                    <button class="btn">Buscar</button>
+                </form>
+                <div class="fila" id="fila" aria-hidden="true"></div>
+            </div>
+        </header>
+
+        <main class="in" id="titulos">
+            <div class="barra">
+                <h2><span id="conta" role="status">Disponible ahora</span></h2>
+                <div class="temas" id="temas" role="group" aria-label="Filtrar por tema"></div>
+            </div>
+
+            <!--
+                Un <li> por e-book. data-tema crea el filtro cuando hay más de un tema.
+                data-busca son palabras que la gente escribe y que no aparecen en el texto.
+            -->
+            <ul class="grade" id="lista">
+                <li
+                    data-tema="Biblia"
+                    data-busca="estudio bíblico cristiano cristiana dios jesús fe oración predicar prédica pentateuco moisés antiguo testamento devocional"
+                >
+                    <a class="item" href="/codigo-divino">
+                        <img
+                            src="/img/codigo-divino/portada.webp"
+                            width="640"
+                            height="888"
+                            alt="Portada de Código Divino"
+                        />
+                        <h3>Código Divino</h3>
+                        <p>Génesis, Éxodo y Levítico versículo por versículo, con 170 bosquejos de Josué.</p>
+                        <span class="preco">US$ 9,90</span>
+                        <span class="btn">Ver el e-book</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="vazio" id="vazio" hidden>
+                <h3></h3>
+                <p>Prueba con otra palabra o mira lo que ya está disponible.</p>
+                <button class="btn" type="button">Ver todos los títulos</button>
+            </div>
+        </main>
+
+        <footer>
+            <div class="in">© <span id="y">2026</span> Readly Shop. Todos los derechos reservados.</div>
+        </footer>
+
+        <script>
+            {
+                const $ = (id) => document.getElementById(id);
+                const itens = [...$("lista").children];
+                const temas = [...new Set(itens.map((li) => li.dataset.tema))];
+                const limpa = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+                // Palabras que no ayudan a encontrar un título.
+                const ignora = /^(.{1,2}|los|las|una|uno|del|que|con|por|para|como|sobre|quiero|libros?|e-?books?|guias?)$/;
+                const textos = itens.map((li) => limpa([li.textContent, li.dataset.tema, li.dataset.busca].join(" ")));
+                let tema = "";
+
+                const mostra = () => {
+                    const texto = $("q").value.trim();
+                    const palabras = limpa(texto).split(/[^a-z0-9-]+/).filter((p) => p && !ignora.test(p));
+                    let n = 0;
+                    itens.forEach((li, i) => {
+                        const ok = (!tema || li.dataset.tema === tema) && palabras.every((p) => textos[i].includes(p));
+                        li.hidden = !ok;
+                        n += ok;
+                    });
+                    $("conta").textContent = !texto && !tema ? "Disponible ahora" : n === 1 ? "1 resultado" : `${n} resultados`;
+                    $("vazio").hidden = n > 0;
+                    $("vazio").querySelector("h3").textContent = `Todavía no tenemos nada sobre "${texto}"`;
+                    $("temas")
+                        .querySelectorAll("button")
+                        .forEach((b) => b.setAttribute("aria-pressed", b.dataset.t === tema));
+                };
+                const elige = (t) => {
+                    tema = t;
+                    mostra();
+                };
+
+                $("lista").classList.toggle("solo", itens.length === 1);
+                if (temas.length > 1) {
+                    for (const t of ["", ...temas]) {
+                        const b = document.createElement("button");
+                        b.type = "button";
+                        b.dataset.t = t;
+                        b.textContent = t || "Todo";
+                        b.onclick = () => elige(t);
+                        $("temas").append(b);
+                    }
+                }
+                if (itens.length > 3) {
+                    itens.slice(0, 6).forEach((li) => {
+                        const img = li.querySelector("img").cloneNode();
+                        img.alt = "";
+                        $("fila").append(img);
+                    });
+                }
+
+                // Escribir busca en todos los temas, aunque haya un filtro puesto.
+                $("q").oninput = () => elige("");
+                $("busca").onsubmit = (e) => {
+                    e.preventDefault();
+                    $("q").blur();
+                    $("titulos").scrollIntoView();
+                };
+                $("vazio").querySelector("button").onclick = () => {
+                    $("q").value = "";
+                    elige("");
+                    $("q").focus();
+                };
+                mostra();
+
+                // El origen de la visita (UTM, src, sck) sigue hasta la página del e-book.
+                const origen = new URLSearchParams(
+                    [...new URLSearchParams(location.search)].filter(([k]) => /^(utm_\w+|src|sck)$/.test(k)),
+                ).toString();
+                if (origen) document.querySelectorAll("a.item").forEach((a) => (a.href += "?" + origen));
+
+                $("y").textContent = new Date().getFullYear();
+            }
+        </script>
+    </body>
+</html>

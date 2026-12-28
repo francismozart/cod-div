@@ -3,7 +3,6 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/", "destination": "/codigo-divino", "permanent": false },
     { "source": "/index-v2", "destination": "/codigo-divino", "permanent": true }
   ],
   "headers": [
