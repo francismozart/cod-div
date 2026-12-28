@@ -317,6 +317,19 @@
                 border-top: 1px solid var(--line);
                 font-size: 16px;
             }
+            footer ul {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0 28px;
+            }
+            footer a {
+                display: inline-block;
+                padding: 10px 0;
+                text-underline-offset: 4px;
+            }
+            footer p {
+                margin-top: 6px;
+            }
 
             @media (max-width: 900px) {
                 .grade {
@@ -457,7 +470,17 @@
         </main>
 
         <footer>
-            <div class="in">© <span id="y">2026</span> Readly Shop. Todos los derechos reservados.</div>
+            <div class="in">
+                <ul>
+                    <li>Contacto: <a href="mailto:francismozart@gmail.com">francismozart@gmail.com</a></li>
+                    <li><a href="/privacidad">Política de privacidad</a></li>
+                </ul>
+                <p>
+                    Este sitio usa cookies de Meta para medir visitas y mostrar anuncios.
+                    <a href="/privacidad#cookies">Cómo limitarlas</a>
+                </p>
+                <p>© <span id="y">2026</span> Readly Shop. Todos los derechos reservados.</p>
+            </div>
         </footer>
 
         <script>

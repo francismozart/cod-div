@@ -4,6 +4,7 @@ Site estático de www.readlyshop.com, publicado na Vercel.
 
 - `index.html`: home com busca e vitrine
 - `codigo-divino/`: página de venda do Código Divino
+- `privacidad/`: política de privacidade. Atualize quando entrar ferramenta que colete dados.
 
 ## Adicionar um e-book
 
