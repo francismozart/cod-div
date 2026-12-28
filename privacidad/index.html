@@ -114,6 +114,7 @@
                 font-size: 16px;
             }
         </style>
+        <script src="/cookies.js" defer></script>
     </head>
     <body>
         <header>
@@ -135,7 +136,7 @@
             <ul>
                 <li>
                     Al visitar el sitio: dirección IP, tipo de navegador y dispositivo, páginas que
-                    abres, si tocas el botón de compra y el enlace o anuncio que te trajo.
+                    abres y el enlace o anuncio que te trajo.
                 </li>
                 <li>
                     Al comprar: Hotmart recoge los datos del pago y nos comparte los de tu pedido, como
@@ -155,35 +156,30 @@
 
             <h2 id="cookies">Cookies y píxel de Meta</h2>
             <p>
-                La página de inicio y las páginas de venta usan el píxel de Meta, la empresa de Facebook e
-                Instagram. Se activa al abrir la página y le informa a Meta de tu visita. Meta puede
-                relacionarla con tu cuenta y usarla para medir y mostrar anuncios.
+                Con tu permiso, la página de inicio y las páginas de venta usan el píxel de Meta, la empresa de
+                Facebook e Instagram. Le informa a Meta qué páginas abres y si tocas el botón de compra. Una
+                página puede tratar de un tema personal, como la religión. Meta puede relacionar tu visita con tu
+                cuenta y usarla para medir y mostrar anuncios.
             </p>
             <p>
-                El píxel guarda la cookie <code>_fbp</code>, que identifica tu navegador. Si llegas desde un
-                anuncio de Meta, también guarda <code>_fbc</code>, que identifica ese clic. Las dos duran
-                hasta 90 días. Además, anota en tu navegador desde qué sitio llegaste.
+                Si rechazas, el píxel no se carga y el sitio funciona igual. Tu respuesta queda guardada en tu
+                navegador y puedes cambiarla cuando quieras:
+                <button type="button" data-cookies hidden>Configurar cookies</button>
             </p>
             <p>
-                Hotmart también informa a Meta cuando abres el pago o compras. Ese aviso puede incluir datos
-                de contacto codificados, para que Meta reconozca tu cuenta.
+                Si aceptas, el píxel guarda la cookie <code>_fbp</code>, que identifica tu navegador. Si llegas
+                desde un anuncio de Meta, también guarda <code>_fbc</code>, que identifica ese clic. Las dos duran
+                hasta 90 días. Además, anota en tu navegador desde qué sitio llegaste. Cuando cambias tu respuesta
+                a "Rechazar", borramos estos datos de tu navegador.
             </p>
-            <p>Para limitarlo, puedes:</p>
-            <ul>
-                <li>
-                    bloquear o borrar las cookies en la configuración de tu navegador. El sitio sigue
-                    funcionando;
-                </li>
-                <li>
-                    cambiar tus
-                    <a href="https://www.facebook.com/adpreferences/ad_settings">preferencias de anuncios de Meta</a>;
-                </li>
-                <li>
-                    rechazar la publicidad personalizada en
-                    <a href="https://optout.aboutads.info/">AboutAds</a> o, en Europa, en
-                    <a href="https://www.youronlinechoices.eu/">Your Online Choices</a>.
-                </li>
-            </ul>
+            <p>
+                Tu respuesta vale para este sitio. En su página de pago, Hotmart también informa a Meta cuando
+                abres el pago o compras. Ese aviso puede incluir datos de contacto codificados, para que Meta
+                reconozca tu cuenta. Para limitarlo, puedes cambiar tus
+                <a href="https://www.facebook.com/adpreferences/ad_settings">preferencias de anuncios de Meta</a> o
+                rechazar la publicidad personalizada en <a href="https://optout.aboutads.info/">AboutAds</a> o, en
+                Europa, en <a href="https://www.youronlinechoices.eu/">Your Online Choices</a>.
+            </p>
 
             <h2>Con quién se comparten</h2>
             <ul>
@@ -193,7 +189,7 @@
                     pasar al pago, también recibe el dato de qué anuncio o enlace te trajo.
                 </li>
                 <li>
-                    Meta recibe los datos del píxel, que también pasan por un servidor de conversiones en
+                    Meta recibe los datos del píxel si lo aceptas. También pasan por un servidor de conversiones en
                     Estados Unidos. Lee su
                     <a href="https://www.facebook.com/privacy/policy">política de privacidad</a>.
                 </li>

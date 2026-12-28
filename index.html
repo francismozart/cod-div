@@ -397,20 +397,11 @@
             }
         </style>
 
-        <!-- Meta Pixel Code -->
         <script>
-        !function(f,b,e,v,n,t,s)
-        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-        n.queue=[];t=b.createElement(e);t.async=!0;
-        t.src=v;s=b.getElementsByTagName(e)[0];
-        s.parentNode.insertBefore(t,s)}(window, document,'script',
-        'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '3046214605584924');
-        fbq('track', 'PageView');
+            // cookies.js envía estos eventos a Meta solo si la persona acepta.
+            window.pixelEventos = [["track", "PageView"]];
         </script>
-        <!-- End Meta Pixel Code -->
+        <script src="/cookies.js" defer></script>
     </head>
     <body>
         <header>
@@ -476,8 +467,8 @@
                     <li><a href="/privacidad">Política de privacidad</a></li>
                 </ul>
                 <p>
-                    Este sitio usa cookies de Meta para medir visitas y mostrar anuncios.
-                    <a href="/privacidad#cookies">Cómo limitarlas</a>
+                    Este sitio usa cookies de Meta solo si las aceptas.
+                    <button type="button" data-cookies hidden>Configurar cookies</button>
                 </p>
                 <p>© <span id="y">2026</span> Readly Shop. Todos los derechos reservados.</p>
             </div>
