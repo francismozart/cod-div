@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Código Divino: Génesis, Éxodo, Levítico y Josué explicados</title>
+        <meta
+            name="description"
+            content="Génesis, Éxodo y Levítico explicados, más 170 bosquejos de Josué para estudiar o enseñar. Material digital en español. US$ 9,90, pago único."
+        />
+        <meta name="theme-color" content="#FBF8F1" />
+        <link rel="canonical" href="https://www.readlyshop.com/codigo-divino" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.readlyshop.com/codigo-divino" />
+        <meta property="og:locale" content="es_LA" />
+        <meta property="og:site_name" content="Readly Shop" />
+        <meta property="og:title" content="Génesis, Éxodo y Levítico, versículo por versículo" />
+        <meta
+            property="og:description"
+            content="Una guía digital en español para entender los libros donde muchos dejan la lectura."
+        />
+        <meta property="og:image" content="https://www.readlyshop.com/img/codigo-divino/og.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces.woff2" crossorigin />
+        <link rel="preload" as="image" href="/img/codigo-divino/portada.webp" fetchpriority="high" />
+        <link
+            rel="icon"
+            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FFC300'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%231D1E20' font-family='serif'%3E%E2%9C%9D%3C/text%3E%3C/svg%3E"
+        />
+
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Product",
+                "name": "Código Divino",
+                "description": "Estudio digital de Génesis, Éxodo y Levítico versículo por versículo, con 170 bosquejos de Josué.",
+                "image": "https://www.readlyshop.com/img/codigo-divino/og.jpg",
+                "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.readlyshop.com/codigo-divino",
+                    "price": "9.90",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock"
+                }
+            }
+        </script>
+
+        <style>
+            @font-face {
+                font-family: "Fraunces";
+                font-weight: 600;
+                font-display: swap;
+                src: url("/fonts/fraunces.woff2") format("woff2");
+            }
+            @font-face {
+                font-family: "Inter";
+                font-weight: 400;
+                font-display: swap;
+                src: url("/fonts/inter-400.woff2") format("woff2");
+            }
+            @font-face {
+                font-family: "Inter";
+                font-weight: 700;
+                font-display: swap;
+                src: url("/fonts/inter-700.woff2") format("woff2");
+            }
+            :root {
+                --ink: #1d1e20;
+                --ink-soft: #3a3a3e;
+                --gold: #ffc300;
+                --gold-ink: #7a5a00;
+                --cream: #fbf8f1;
+                --cream-2: #f4eedf;
+                --paper: #ffffff;
+                --line: #e9e2d2;
+                --line-strong: #d9cfb6;
+                --serif: "Fraunces", Georgia, serif;
+                --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            }
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+            html {
+                scroll-behavior: smooth;
+                scroll-padding-top: 80px;
+            }
+            body {
+                font-family: var(--sans);
+                font-size: 17px;
+                line-height: 1.6;
+                color: var(--ink);
+                background: var(--cream);
+                -webkit-font-smoothing: antialiased;
+            }
+            ::selection {
+                background: var(--gold);
+                color: var(--ink);
+            }
+            img {
+                display: block;
+                max-width: 100%;
+                height: auto;
+            }
+            a {
+                color: inherit;
+            }
+            ul {
+                list-style: none;
+            }
+            :focus-visible {
+                outline: 3px solid var(--gold-ink);
+                outline-offset: 3px;
+                border-radius: 4px;
+            }
+            .dark :focus-visible {
+                outline-color: var(--gold);
+            }
+            .wrap {
+                width: min(1100px, 100% - 44px);
+                margin-inline: auto;
+            }
+            .sec {
+                padding: clamp(60px, 8vw, 104px) 0;
+            }
+            .paper {
+                background: var(--paper);
+            }
+            .dark {
+                background: var(--ink);
+                color: #f2efe7;
+            }
+            h1,
+            h2,
+            h3 {
+                font-family: var(--serif);
+                font-weight: 600;
+                line-height: 1.1;
+                letter-spacing: -0.015em;
+                text-wrap: balance;
+            }
+            h2 {
+                font-size: clamp(1.95rem, 4vw, 3rem);
+                margin-bottom: 20px;
+            }
+            p {
+                max-width: 62ch;
+                text-wrap: pretty;
+            }
+            p + p {
+                margin-top: 16px;
+            }
+            .lead {
+                font-size: clamp(1.08rem, 1.7vw, 1.25rem);
+                color: var(--ink-soft);
+            }
+            .dark .lead {
+                color: #d3cdc1;
+            }
+
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                min-height: 54px;
+                padding: 14px 30px;
+                border-radius: 999px;
+                background: var(--gold);
+                color: #231a00;
+                font-weight: 700;
+                text-align: center;
+                text-decoration: none;
+                box-shadow: 0 12px 28px -12px rgba(184, 134, 11, 0.7);
+                transition: background 0.16s;
+            }
+            .btn:hover {
+                background: #ffd84d;
+            }
+            .skip-link {
+                position: absolute;
+                left: -9999px;
+                top: 0;
+                z-index: 100;
+                background: var(--ink);
+                color: #fff;
+                padding: 12px 18px;
+            }
+            .skip-link:focus {
+                left: 0;
+            }
+
+            .nav {
+                border-bottom: 1px solid var(--line);
+            }
+            .nav .wrap {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 16px;
+                min-height: 64px;
+            }
+            .logo {
+                font-family: var(--serif);
+                font-weight: 600;
+                font-size: 1.25rem;
+            }
+            .nav a {
+                display: inline-flex;
+                align-items: center;
+                min-height: 44px;
+                text-underline-offset: 5px;
+            }
+
+            .hero {
+                padding: clamp(32px, 5vw, 64px) 0 clamp(48px, 7vw, 88px);
+            }
+            .hero .wrap {
+                display: grid;
+                grid-template-columns: 1.25fr 0.75fr;
+                gap: clamp(32px, 6vw, 80px);
+                align-items: center;
+            }
+            .hero h1 {
+                font-size: clamp(2.2rem, 5.4vw, 4rem);
+                margin-bottom: 20px;
+            }
+            .hero .btn {
+                margin-top: 28px;
+            }
+            .facts {
+                margin-top: 16px;
+                font-size: 1rem;
+                font-weight: 700;
+            }
+            .hero img {
+                width: min(100%, 340px);
+                margin-inline: auto;
+                filter: drop-shadow(-10px 14px 16px rgba(60, 45, 10, 0.28));
+            }
+
+            .books {
+                margin-top: 44px;
+            }
+            .books li {
+                display: grid;
+                grid-template-columns: 0.9fr 1.1fr;
+                gap: 8px 48px;
+                padding: 26px 0;
+                border-top: 1px solid rgba(255, 255, 255, 0.18);
+            }
+            .books h3 {
+                font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+                color: var(--gold);
+            }
+            .books p {
+                color: #d3cdc1;
+            }
+
+            .who {
+                display: grid;
+                grid-template-columns: 0.8fr 1.2fr;
+                gap: 24px 64px;
+            }
+            .checks {
+                display: grid;
+                gap: 16px;
+            }
+            .checks li {
+                position: relative;
+                padding-left: 38px;
+            }
+            .checks li::before {
+                content: "";
+                position: absolute;
+                left: 4px;
+                top: 0.35em;
+                width: 9px;
+                height: 16px;
+                border: solid var(--gold-ink);
+                border-width: 0 3px 3px 0;
+                transform: rotate(42deg);
+            }
+
+            .offer {
+                background: linear-gradient(180deg, var(--cream), var(--cream-2));
+            }
+            .offer-card {
+                display: grid;
+                grid-template-columns: 1.2fr 0.8fr;
+                max-width: 960px;
+                margin-inline: auto;
+                background: var(--paper);
+                border-radius: 18px;
+                overflow: hidden;
+                box-shadow: 0 24px 50px -30px rgba(60, 45, 10, 0.5);
+            }
+            .offer-card > div {
+                padding: clamp(28px, 4.5vw, 52px);
+            }
+            .offer-card h2 {
+                font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+            }
+            .offer-card h3 {
+                font-size: 1.25rem;
+                margin: 30px 0 14px;
+            }
+            .offer-card .checks {
+                gap: 11px;
+            }
+            .buy {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+            .buy .price {
+                color: var(--gold);
+                font-family: var(--serif);
+                font-weight: 600;
+                font-size: clamp(2.8rem, 6vw, 4rem);
+                line-height: 1;
+                margin-bottom: 14px;
+                white-space: nowrap;
+            }
+            .buy .price small {
+                font-size: 0.42em;
+            }
+            .buy .btn {
+                margin: 26px 0 18px;
+            }
+            .buy p {
+                color: #d3cdc1;
+                font-size: 1rem;
+            }
+
+            .faq {
+                margin-top: 28px;
+                border-bottom: 1px solid var(--line-strong);
+            }
+            .faq details {
+                border-top: 1px solid var(--line-strong);
+            }
+            .faq summary {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 20px;
+                min-height: 64px;
+                padding: 14px 0;
+                font-weight: 700;
+                cursor: pointer;
+                list-style: none;
+            }
+            .faq summary::-webkit-details-marker {
+                display: none;
+            }
+            .faq summary::after {
+                content: "";
+                flex: none;
+                width: 10px;
+                height: 10px;
+                margin-right: 6px;
+                border: solid var(--gold-ink);
+                border-width: 0 2.5px 2.5px 0;
+                transform: rotate(45deg);
+                transition: transform 0.2s;
+            }
+            .faq details[open] summary::after {
+                transform: rotate(-135deg);
+            }
+            .faq details p {
+                padding-bottom: 24px;
+                color: var(--ink-soft);
+            }
+            .faq + .btn {
+                margin-top: 40px;
+            }
+
+            footer {
+                padding: 32px 0 112px;
+                border-top: 1px solid var(--line);
+                font-size: 1rem;
+            }
+            .sticky {
+                position: fixed;
+                inset: auto 0 0;
+                z-index: 45;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 14px 28px;
+                padding: 10px 22px calc(10px + env(safe-area-inset-bottom));
+                background: var(--paper);
+                border-top: 1px solid var(--line-strong);
+                transform: translateY(110%);
+                visibility: hidden;
+                transition:
+                    transform 0.3s,
+                    visibility 0.3s;
+            }
+            .sticky.show {
+                transform: none;
+                visibility: visible;
+            }
+            .sticky b {
+                white-space: nowrap;
+            }
+            .sticky .btn {
+                min-height: 48px;
+                padding: 10px 22px;
+                box-shadow: none;
+            }
+
+            @media (max-width: 800px) {
+                .hero .wrap,
+                .who,
+                .offer-card,
+                .books li {
+                    grid-template-columns: 1fr;
+                }
+                .hero img {
+                    width: 230px;
+                }
+                .hero .btn,
+                .buy .btn {
+                    width: 100%;
+                }
+                .sticky {
+                    justify-content: space-between;
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                html {
+                    scroll-behavior: auto;
+                }
+                * {
+                    transition: none !important;
+                }
+            }
+        </style>
+
+        <!-- Meta Pixel Code -->
+        <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '3046214605584924');
+        fbq('track', 'PageView');
+        fbq('track', 'ViewContent', {
+            content_name: 'Código Divino',
+            content_type: 'product',
+            content_ids: ['D106421757C'],
+            value: 9.9,
+            currency: 'USD',
+        });
+        </script>
+        <!-- End Meta Pixel Code -->
+    </head>
+    <body>
+        <a class="skip-link" href="#top">Saltar al contenido</a>
+        <nav class="nav" aria-label="Principal">
+            <div class="wrap">
+                <span class="logo">Código Divino</span>
+                <a href="#contenido">Qué incluye</a>
+            </div>
+        </nav>
+
+        <main id="top">
+            <section class="hero" id="hero">
+                <div class="wrap">
+                    <div>
+                        <h1>Entiende Génesis, Éxodo y Levítico sin abandonar a mitad de camino</h1>
+                        <p class="lead">
+                            Cada versículo viene explicado en lenguaje sencillo, con ideas para
+                            aplicarlo en tu vida. También recibes 170 bosquejos de Josué y una guía
+                            de 30 días de oración.
+                        </p>
+                        <a
+                            class="btn"
+                            href="https://pay.hotmart.com/D106421757C?checkoutMode=10"
+                            data-action="goto-checkout"
+                            >Quiero empezar por Génesis</a
+                        >
+                        <p class="facts">US$ 9,90, pago único. Garantía de 7 días.</p>
+                    </div>
+                    <img
+                        src="/img/codigo-divino/portada.webp"
+                        width="640"
+                        height="888"
+                        alt="Portada de Código Divino, con una Biblia abierta e iluminada"
+                        fetchpriority="high"
+                    />
+                </div>
+            </section>
+
+            <section class="sec paper">
+                <div class="wrap">
+                    <h2>¿Te ha pasado esto?</h2>
+                    <p class="lead">
+                        Empiezas a leer la Biblia con ganas. Génesis se entiende, Éxodo cuesta un
+                        poco más y en Levítico aparecen leyes y ofrendas que nadie te explicó. Dejas
+                        la lectura para otro día y pasan los meses.
+                    </p>
+                    <p class="lead">
+                        Código Divino te acompaña justo en esa parte, versículo por versículo.
+                    </p>
+                </div>
+            </section>
+
+            <section class="sec dark" id="contenido">
+                <div class="wrap">
+                    <h2>Lo que vas a estudiar</h2>
+                    <p class="lead">Material digital en español, para leer en el celular, la tableta o la computadora.</p>
+                    <ul class="books">
+                        <li>
+                            <h3>Génesis</h3>
+                            <p>Cada versículo explicado, con reflexiones y aplicaciones para el día a día.</p>
+                        </li>
+                        <li>
+                            <h3>Éxodo</h3>
+                            <p>El mensaje del libro, versículo por versículo y en lenguaje accesible.</p>
+                        </li>
+                        <li>
+                            <h3>Levítico</h3>
+                            <p>El propósito de las leyes y las ofrendas, y qué enseñan hoy.</p>
+                        </li>
+                        <li>
+                            <h3>170 bosquejos de Josué</h3>
+                            <p>
+                                Resúmenes por tema con enseñanzas, aplicaciones y oraciones. Sirven para
+                                estudiar o para preparar una clase.
+                            </p>
+                        </li>
+                        <li>
+                            <h3>30 días de oración</h3>
+                            <p>Una guía devocional basada en los cinco primeros libros de la Biblia.</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="sec paper">
+                <div class="wrap who">
+                    <h2>Es para ti si</h2>
+                    <ul class="checks lead">
+                        <li>Lees la Biblia y sientes que te pierdes parte del mensaje.</li>
+                        <li>Empezaste a leerla más de una vez y la dejaste.</li>
+                        <li>Eres nuevo en la fe y buscas explicaciones claras.</li>
+                        <li>Preparas clases, prédicas o reuniones de célula y quieres un punto de partida.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="sec offer" id="oferta">
+                <div class="wrap">
+                    <div class="offer-card">
+                        <div>
+                            <h2>Todo el material en una sola compra</h2>
+                            <ul class="checks">
+                                <li>Génesis, versículo por versículo</li>
+                                <li>Éxodo, versículo por versículo</li>
+                                <li>Levítico, versículo por versículo</li>
+                                <li>170 bosquejos del libro de Josué</li>
+                                <li>30 días de oración</li>
+                            </ul>
+                            <h3>También recibes 5 guías adicionales</h3>
+                            <ul class="checks">
+                                <li>Los 10 Mandamientos: historia y aplicación espiritual</li>
+                                <li>Los milagros de Jesús</li>
+                                <li>Historias bíblicas para toda la familia</li>
+                                <li>Devocionales de poder: 30 días</li>
+                                <li>Manual de interpretación bíblica para principiantes</li>
+                            </ul>
+                        </div>
+                        <div class="buy dark">
+                            <p class="price"><small>US$</small> 9,90</p>
+                            <p>Pagas una sola vez, en tu moneda local.</p>
+                            <a
+                                class="btn"
+                                href="https://pay.hotmart.com/D106421757C?checkoutMode=10"
+                                data-action="goto-checkout"
+                                >Quiero el material</a
+                            >
+                            <p>El acceso llega a tu correo cuando se confirma el pago. Compra procesada por Hotmart.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="sec paper">
+                <div class="wrap">
+                    <h2>Tienes 7 días para decidir</h2>
+                    <p class="lead">
+                        Recibe el material y léelo. Si no te sirve, pide el reembolso dentro de los 7
+                        días y te devolvemos el dinero.
+                    </p>
+                </div>
+            </section>
+
+            <section class="sec">
+                <div class="wrap">
+                    <h2>Preguntas frecuentes</h2>
+                    <div class="faq">
+                        <details>
+                            <summary>¿Incluye toda la Biblia?</summary>
+                            <p>
+                                El estudio versículo por versículo cubre Génesis, Éxodo y Levítico. Josué
+                                viene en 170 bosquejos. Las guías adicionales tratan otros temas, como los
+                                milagros de Jesús.
+                            </p>
+                        </details>
+                        <details>
+                            <summary>¿Cómo recibo el material?</summary>
+                            <p>
+                                Cuando se confirma el pago, te llega un correo con el acceso. Todo es
+                                digital y no hay envío físico.
+                            </p>
+                        </details>
+                        <details>
+                            <summary>¿Necesito conocimientos previos?</summary>
+                            <p>
+                                No. El lenguaje es claro y sirve tanto si estás empezando como si ya
+                                enseñas a otras personas.
+                            </p>
+                        </details>
+                        <details>
+                            <summary>¿Puedo pagar en mi moneda?</summary>
+                            <p>
+                                Sí. El precio está en dólares y Hotmart te muestra el valor en tu moneda
+                                antes de pagar.
+                            </p>
+                        </details>
+                        <details>
+                            <summary>¿Y si no es lo que esperaba?</summary>
+                            <p>Tienes 7 días para pedir el reembolso completo.</p>
+                        </details>
+                    </div>
+                    <a
+                        class="btn"
+                        href="https://pay.hotmart.com/D106421757C?checkoutMode=10"
+                        data-action="goto-checkout"
+                        >Quiero empezar por Génesis</a
+                    >
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="wrap">© <span id="y">2026</span> Readly Shop. Todos los derechos reservados.</div>
+        </footer>
+
+        <div class="sticky" id="sticky">
+            <b>US$ 9,90</b>
+            <a
+                class="btn"
+                href="https://pay.hotmart.com/D106421757C?checkoutMode=10"
+                data-action="goto-checkout"
+                >Quiero el material</a
+            >
+        </div>
+
+        <script>
+            document.getElementById("y").textContent = new Date().getFullYear();
+
+            const sticky = document.getElementById("sticky");
+            new IntersectionObserver(([e]) => {
+                sticky.classList.toggle("show", !e.isIntersecting);
+            }).observe(document.getElementById("hero"));
+
+            // Lleva el origen de la visita (UTM, src, sck) al checkout de Hotmart.
+            // sck acepta hasta 30 caracteres y aparece en el informe de ventas.
+            function checkoutUrl(href, search) {
+                const url = new URL(href);
+                const entrada = new URLSearchParams(search);
+                for (const [k, v] of entrada) {
+                    if (/^(utm_\w+|src|sck)$/.test(k)) url.searchParams.set(k, v);
+                }
+                if (!url.searchParams.has("sck") && entrada.get("utm_source")) {
+                    const partes = ["utm_source", "utm_campaign", "utm_content"]
+                        .map((k) => entrada.get(k))
+                        .filter(Boolean);
+                    url.searchParams.set("sck", partes.join("|").slice(0, 30));
+                }
+                return url.toString();
+            }
+
+            document.querySelectorAll('[data-action="goto-checkout"]').forEach((a) => {
+                a.href = checkoutUrl(a.href, location.search);
+                // Hotmart ya envía InitiateCheckout con este mismo píxel; aquí va un evento propio.
+                a.addEventListener("click", () => fbq("trackCustom", "ClickCheckout"));
+            });
+        </script>
+    </body>
+</html>
