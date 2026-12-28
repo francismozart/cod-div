@@ -317,6 +317,19 @@
                 border-top: 1px solid var(--line);
                 font-size: 16px;
             }
+            footer ul {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0 28px;
+            }
+            footer a {
+                display: inline-block;
+                padding: 10px 0;
+                text-underline-offset: 4px;
+            }
+            footer p {
+                margin-top: 6px;
+            }
 
             @media (max-width: 900px) {
                 .grade {
@@ -384,20 +397,11 @@
             }
         </style>
 
-        <!-- Meta Pixel Code -->
         <script>
-        !function(f,b,e,v,n,t,s)
-        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-        n.queue=[];t=b.createElement(e);t.async=!0;
-        t.src=v;s=b.getElementsByTagName(e)[0];
-        s.parentNode.insertBefore(t,s)}(window, document,'script',
-        'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '3046214605584924');
-        fbq('track', 'PageView');
+            // cookies.js envía estos eventos a Meta solo si la persona acepta.
+            window.pixelEventos = [["track", "PageView"]];
         </script>
-        <!-- End Meta Pixel Code -->
+        <script src="/cookies.js" defer></script>
     </head>
     <body>
         <header>
@@ -457,7 +461,17 @@
         </main>
 
         <footer>
-            <div class="in">© <span id="y">2026</span> Readly Shop. Todos los derechos reservados.</div>
+            <div class="in">
+                <ul>
+                    <li>Contacto: <a href="mailto:francismozart@gmail.com">francismozart@gmail.com</a></li>
+                    <li><a href="/privacidad">Política de privacidad</a></li>
+                </ul>
+                <p>
+                    Este sitio usa cookies de Meta solo si las aceptas.
+                    <button type="button" data-cookies hidden>Configurar cookies</button>
+                </p>
+                <p>© <span id="y">2026</span> Readly Shop. Todos los derechos reservados.</p>
+            </div>
         </footer>
 
         <script>
